@@ -9,6 +9,7 @@
   qualifications: BDS (CU), DDS (BSMMU)
   registration: '2094'
   image: /assets/images/gallery/doctors/dr-haris-muhammad-wali-ur-rahman-profile.jpeg
+  portrait: /assets/images/doctors/haris-portrait.webp
   poster: /assets/images/gallery/doctors/dr-haris-muhammad-wali-ur-rahman-updated-profile.png
   profile_id: p01
   facebook_key: haris_facebook
@@ -31,6 +32,7 @@
   qualifications: BDS (DU), PGDAC (India)
   registration: '5508'
   image: /assets/images/gallery/doctors/dr-sufia-rahaman-brishty-profile.jpeg
+  portrait: /assets/images/doctors/sufia-portrait.webp
   poster: /assets/images/gallery/doctors/dr-sufia-rahaman-brishty-updated-profile.png
   profile_id: p02
   facebook_key: sufia_facebook

@@ -9,7 +9,7 @@ description: Meet Dr. Haris, Associate Professor and Head of Dental Pharmacology
 {% for doctor in site.data.doctors %}
   <article class="doctor-profile" id="{{ doctor.id }}">
     <div class="profile-visual">
-      <div class="doctor-photo doctor-photo--{{ doctor.id }}"><img src="{{ doctor.image | relative_url }}" alt="{{ doctor.name }}" loading="lazy"></div>
+      <div class="doctor-photo doctor-photo--{{ doctor.id }}"><img src="{{ doctor.portrait | relative_url }}" alt="{{ doctor.name }}" loading="lazy" width="480" height="600"></div>
       <a class="text-link" href="{{ doctor.poster | relative_url }}" data-gallery-id="{{ doctor.profile_id }}">View updated profile poster ↗</a>
     </div>
     <div class="profile-copy">
